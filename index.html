@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VirtualCamera LoopVideo – Datenschutz &amp; Support / Privacy &amp; Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ecedef;
+      --panel: #fafafa;
+      --border: #d4d6da;
+      --text: #17181b;
+      --muted: #5c6068;
+      --accent: #b38f00;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1e2024;
+        --panel: #2b2e34;
+        --border: #3a3e46;
+        --text: #f2f3f0;
+        --muted: #a9adb5;
+        --accent: #ffd23f;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      margin-bottom: 32px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      margin: 0 0 6px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.85rem;
+      line-height: 1.25;
+    }
+    nav {
+      margin-top: 14px;
+      font-size: 0.95rem;
+    }
+    nav a {
+      color: var(--text);
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 2px;
+      margin-right: 12px;
+    }
+    article {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 28px 26px;
+      margin-bottom: 24px;
+    }
+    .date {
+      margin: 0 0 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 1.2rem;
+    }
+    article h2:first-of-type { margin-top: 0; }
+    h3 {
+      margin: 20px 0 6px;
+      font-size: 1.05rem;
+    }
+    p { margin: 0 0 12px; }
+    a { color: inherit; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="brand">RINGPAPERS / VirtualCamera LoopVideo</p>
+      <h1>Datenschutz &amp; Support</h1>
+      <p>Informationen zur lokalen Kamera- und Clip-Verarbeitung unter Windows 11.</p>
+      <nav>
+        <a href="#de">Deutsch</a>
+        <a href="#en">English</a>
+        <a href="mailto:kroxoko@gmail.com">Support</a>
+      </nav>
+    </header>
+
+    <article id="de" lang="de">
+      <p class="date">Stand: 6. Dezember 2026</p>
+
+      <h2>Verantwortlicher und Kontakt</h2>
+      <p>Verantwortlicher: Alex Ovcinnikov (RINGPAPERS).</p>
+      <p>Herausgeber: RINGPAPERS. Support und Datenschutzanfragen: <a href="mailto:kroxoko@gmail.com">kroxoko@gmail.com</a>.</p>
+
+      <h2>Lokale Kameraverarbeitung</h2>
+      <p>VirtualCamera LoopVideo greift ausschließlich auf die von dir ausgewählte Webcam zu, um kurze Video-Clips ohne Ton aufzunehmen oder das Live-Bild lokal an die virtuelle Kamera „LoopVideo Camera“ weiterzureichen. Videoaufnahmen können dein Bild und deine Umgebung enthalten.</p>
+      <p>Die App überträgt keine Aufnahmen, Kamerabilder, Einstellungen oder Nutzungsdaten an den Herausgeber oder einen eigenen Server. VirtualCamera LoopVideo benötigt keine Internetberechtigung (<code>internetClient</code>), enthält keine Werbung, keine eingebaute Nutzungsanalyse, keinen automatischen Absturzbericht und erfordert kein App-Konto.</p>
+      <p>Wenn du „LoopVideo Camera“ in einer anderen Anwendung (etwa Microsoft Teams, Zoom oder einem Browser) als Kamera auswählst, übermittelt jene Anwendung das ausgewählte Live- oder Loop-Bild gemäß deren eigenen Einstellungen und Datenschutzhinweisen.</p>
+
+      <h2>Speicherung und Löschung</h2>
+      <p>Aufgenommene Clips (MP4 ohne Ton und Vorschaubild), Einstellungen (gewählte Webcam, Tastenkürzel, Naht-Vorgabe, Design, Sprache) und ein lokales Fehlerprotokoll (<code>app.log</code>) werden ausschließlich auf deinem Gerät gespeichert. Die Store-Fassung nutzt dafür den privaten Paketcontainer von Windows; andere Windows-Benutzerkonten auf demselben PC haben darauf keinen Zugriff.</p>
+      <p>Für die virtuelle Windows-11-Kamera legt der Aktivierungshelfer einmalig nach deiner Administrator-Bestätigung (UAC) die Kamera-DLL unter <code>%ProgramFiles%\VirtualCamera LoopVideo</code>, den zugehörigen CLSID-Eintrag in <code>HKLM</code> sowie einen lokalen Bildtransport- und Diagnoseordner unter <code>%ProgramData%\VirtualCamera LoopVideo</code> an (mit Zugriffsrechten ausschließlich für dein Benutzerkonto, den Windows-Kameradienst <code>LOCAL SERVICE</code> und Administratoren). Der Bildtransport (<code>frames\</code>) speichert nur das jeweils aktuelle Einzelbild im Speicher-Mapping und keine dauerhaften Aufnahmen; zusätzlich werden lokale Diagnoseprotokolle (<code>service\source.log</code> / <code>source.old.log</code> sowie <code>setup.log</code>) ohne Bild- oder Clipdaten angelegt.</p>
+      <p>Einzelne Clips kannst du jederzeit direkt in der App löschen. Über „Kamera entfernen“ in den Einstellungen entfernst du Kamera-DLL, Registry-Eintrag sowie die Unterordner <code>frames\</code> und <code>service\</code> wieder vom PC (das kleine Protokoll <code>%ProgramData%\VirtualCamera LoopVideo\setup.log</code> kann zur Fehlerdiagnose verbleiben und lässt sich bei Bedarf manuell löschen). Bei einer regulären Deinstallation der Store-Fassung löscht Windows den privaten Paketcontainer samt Clips und Einstellungen automatisch; entferne die Kamera idealerweise vorher in den Einstellungen.</p>
+
+      <h2>Microsoft Store</h2>
+      <p>Microsoft verarbeitet Installation, Updates und Store-Nutzung und kann dem Herausgeber anonymisierte Store-Berichte bereitstellen. Diese Verarbeitung ist von der lokalen App-Funktion getrennt. Siehe <a href="https://privacy.microsoft.com/de-de/privacystatement">Microsoft-Datenschutzerklärung</a>.</p>
+
+      <h2>Support per E-Mail</h2>
+      <p>Bei einer Support- oder Datenschutzanfrage verarbeiten wir deine Absenderadresse, Nachricht und freiwillig gesendete Anhänge zur Beantwortung. Bitte entferne unnötige private Informationen aus Screenshots oder Protokollen. Der Support nutzt Gmail von Google zur Übermittlung und Speicherung von E-Mails.</p>
+      <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO bei anfragebezogener Kommunikation zur App-Nutzung, ansonsten Art. 6 Abs. 1 lit. f DSGVO aufgrund unseres berechtigten Interesses an der Beantwortung. Nachrichten werden gelöscht, sobald sie für Bearbeitung und Rückfragen nicht mehr benötigt werden, soweit keine gesetzlichen Aufbewahrungspflichten entgegenstehen.</p>
+
+      <h2>Diese Website</h2>
+      <p>Diese statische Seite bindet keine Werbung, keine Besuchermessung, keine externen Schriftarten und keine Kontaktformulare ein. Der jeweilige Hostinganbieter verarbeitet technisch erforderliche Verbindungsdaten (z. B. IP-Adresse, Zeitpunkt, angefragte Adresse) zur Auslieferung und Absicherung (Art. 6 Abs. 1 lit. f DSGVO).</p>
+
+      <h2>Deine Rechte</h2>
+      <p>Im Rahmen der gesetzlichen Voraussetzungen bestehen Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit sowie Widerspruch und Beschwerde bei einer Datenschutzaufsichtsbehörde. Anfragen richten sich an die oben genannte Kontaktadresse. Auf ausschließlich auf deinem Gerät gespeicherte Clips und Kamera-Daten haben wir keinen Zugriff.</p>
+    </article>
+
+    <article id="en" lang="en">
+      <p class="date">Updated 6 December 2026</p>
+
+      <h2>Privacy information in English</h2>
+      <p>Controller: Alex Ovcinnikov (RINGPAPERS).</p>
+      <p>Publisher: RINGPAPERS. Support and privacy contact: <a href="mailto:kroxoko@gmail.com">kroxoko@gmail.com</a>.</p>
+
+      <h3>Local camera processing</h3>
+      <p>VirtualCamera LoopVideo accesses only the webcam you choose, in order to record short video clips without audio or pass your live camera feed locally to the virtual camera "LoopVideo Camera". Video recordings may contain your likeness and surroundings.</p>
+      <p>The app never sends recordings, camera frames, settings or usage data to the publisher or any server. VirtualCamera LoopVideo does not request the <code>internetClient</code> capability, contains no advertising, built-in analytics or automatic crash reporting, and requires no app account.</p>
+      <p>When you select "LoopVideo Camera" inside another app (such as Microsoft Teams, Zoom or a web browser), that app transmits the chosen live or loop video feed according to its own settings and privacy policy.</p>
+
+      <h3>Local storage and deletion</h3>
+      <p>Recorded clips (silent MP4 files and thumbnails), settings (selected webcam, shortcut, default seam, theme, language) and a local diagnostic log (<code>app.log</code>) stay exclusively on your device. The Microsoft Store edition uses its private Windows package container, which is isolated from other user accounts on the same PC.</p>
+      <p>After your one-time administrator confirmation (UAC), the setup helper installs the Windows 11 virtual camera DLL under <code>%ProgramFiles%\VirtualCamera LoopVideo</code>, registers its COM CLSID in <code>HKLM</code>, and creates a local frame transport and diagnostics folder under <code>%ProgramData%\VirtualCamera LoopVideo</code> restricted to your user account, the Windows camera service (<code>LOCAL SERVICE</code>), and administrators. The transport (<code>frames\</code>) holds only the current video frame in a file-backed ring buffer and never retains historical recordings; small local diagnostic logs (<code>service\source.log</code> / <code>source.old.log</code> and <code>setup.log</code>) contain no video frames or clip contents.</p>
+      <p>You can delete individual clips inside the app at any time. Selecting "Remove camera" in Settings removes the camera DLL, registry entry, and the <code>frames\</code> and <code>service\</code> subfolders from the PC (the small <code>%ProgramData%\VirtualCamera LoopVideo\setup.log</code> file may remain for diagnostics and can be deleted manually). Standard Store uninstallation automatically removes the app's private package container including all clips and settings; we recommend removing the camera in Settings before uninstalling.</p>
+
+      <h3>Microsoft Store &amp; email support</h3>
+      <p>Microsoft handles Store installation, updates and platform reports separately from local app operation. See the <a href="https://privacy.microsoft.com/en-us/privacystatement">Microsoft Privacy Statement</a>.</p>
+      <p>If you contact support by email, we use Gmail by Google to process your email address, message and voluntary attachments solely to answer your request (Article 6(1)(b) or 6(1)(f) GDPR). Please omit unnecessary personal details from screenshots or logs. Messages are deleted once no longer needed for follow-up unless legal retention duties apply.</p>
+
+      <h3>This website &amp; your rights</h3>
+      <p>This static page includes no advertising, visitor analytics, external fonts or contact forms. The hosting provider processes technically necessary connection data (such as IP address and request timestamp) to serve and secure the page (Article 6(1)(f) GDPR).</p>
+      <p>Subject to applicable law, you may request access, correction, deletion, restriction and portability, object to processing based on legitimate interests, and lodge a complaint with a data protection authority using the contact above. We cannot access clips or camera data stored solely on your device.</p>
+    </article>
+
+    <footer>VirtualCamera LoopVideo · RINGPAPERS · <a href="mailto:kroxoko@gmail.com">kroxoko@gmail.com</a></footer>
+  </main>
+</body>
+</html>
